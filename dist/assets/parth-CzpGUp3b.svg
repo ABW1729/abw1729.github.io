@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 768 768">
+
+  <!-- Left visible brace -->
+  <text x="10%" y="50%" text-anchor="middle" fill="#1aede6" font-size="500" font-family="Courier New"  dominant-baseline="middle">
+    {
+  </text>
+
+  <!-- Visible ANIKET -->
+  <text x="50%" y="45%" text-anchor="middle" fill="white" font-size="140" font-family="Arial" font-weight="bold">
+    ANIKET
+  </text>
+
+  <!-- Visible WANI -->
+  <text x="50%" y="65%" text-anchor="middle" fill="white" font-size="140" font-family="Arial" font-weight="bold">
+    WANI
+  </text>
+
+  <!-- Right visible brace -->
+  <text x="90%" y="50%" text-anchor="middle" fill="#1aede6" font-size="500" font-family="Courier New" dominant-baseline="middle">
+    }
+  </text>
+</svg>
