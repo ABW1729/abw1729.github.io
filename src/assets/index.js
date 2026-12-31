@@ -35,6 +35,11 @@ import globalAi from "./global-ai.jpeg";
 import khoj from "./khoj.jpg";
 import kosh from "./kosh.png";
 import polkadot_dev_cli from "./polkadot-dev-cli.png";
+import metlife from "./metlife.svg";
+import maq from "./maq.png";
+import wiresharkTracer from "./wireshark-tracer.jpg";
+import xv6Scheduler from "./xv6-scheduler.jpg";
+import disasterResponse from "./disaster-response.jpg";
 
 export {
   menu,
@@ -73,5 +78,10 @@ export {
   khoj,
   kosh,
   polkadot_dev_cli,
-  placeholder
+  placeholder,
+  metlife,
+  maq,
+  wiresharkTracer,
+  xv6Scheduler,
+  disasterResponse
 };

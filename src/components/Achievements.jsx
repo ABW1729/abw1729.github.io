@@ -54,7 +54,7 @@ const Achievements = () => {
     >
       <div className={`bg-primary ${styles.flexCenter} ${styles.paddingX}`}>
         <div className={`${styles.boxWidth}`}>
-          <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-white ss:leading-[80px] leading-[80px]">
+          <h1 className="flex-1 font-ubuntu text-[42px] font-bold tracking-tight text-white ss:text-[54px] ss:leading-[72px] leading-[56px]">
             Achievements
           </h1>
         </div>
@@ -99,31 +99,35 @@ const Achievements = () => {
 
 const AchievementCard = (props) => {
   return (
-    <div className="achievement-card flex-shrink-0 flex flex-col md:w-[400px] w-[320px] justify-around px-6 py-4 rounded-[20px] md:mr-10 mr-6 my-5 transition-colors duration-300 transform border hover:border-transparent dark:border-gray-700 dark:hover:border-transparent">
-      <img
-        src={props.icon}
-        alt={props.event}
-        className="w-[65px] h-[65px] rounded-full mt-1 mb-1"
-      />
-      <div className="flex flex-col justify-end mt-4 mb-1">
-        <p className="font-poppins font-normal text-xl text-white leading-[24px] mb-2">
+    <div className="achievement-card my-5 mr-6 flex w-[320px] flex-shrink-0 flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.02] px-6 py-6 transition-colors duration-300 hover:border-teal-200/30 hover:bg-white/[0.04] md:mr-8 md:w-[400px]">
+      <div className="mb-1 mt-1 flex h-[60px] w-[60px] items-center justify-center overflow-hidden rounded-full bg-white p-1.5 ring-2 ring-white/20">
+        <img
+          src={props.icon}
+          alt={props.event}
+          className="h-full w-full object-contain"
+        />
+      </div>
+      <div className="mb-1 mt-4 flex flex-col justify-end">
+        <p className="mb-2 font-ubuntu text-[19px] font-bold tracking-tight leading-[26px] text-white">
           {props.event}
         </p>
-        <p className="font-poppins italic font-normal text-lg text-gradient mb-3">
-          {props.position}
-        </p>
+        {props.position && (
+          <p className="mb-3 font-mono text-[13px] font-medium text-teal-200">
+            {props.position}
+          </p>
+        )}
         {props.content1 && (
-          <p className="font-poppins font-normal text-dimWhite text-sm mb-1">
+          <p className="mb-1.5 font-inter text-[14px] leading-[1.6] text-slate-300">
             🚀 {props.content1}
           </p>
         )}
         {props.content2 && (
-          <p className="font-poppins font-normal text-dimWhite text-sm mb-1">
+          <p className="mb-1.5 font-inter text-[14px] leading-[1.6] text-slate-300">
             ⚡ {props.content2}
           </p>
         )}
         {props.content3 && (
-          <p className="font-poppins font-normal text-dimWhite text-sm mb-4">
+          <p className="mb-3 font-inter text-[14px] leading-[1.6] text-slate-300">
             🔥 {props.content3}
           </p>
         )}

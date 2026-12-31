@@ -44,12 +44,14 @@ const Navbar = () => {
         {navLinks.map((nav, index) => (
           <li
             key={nav.id}
-            className={`font-poppins
-            font-normal
+            className={`font-ubuntu
+            font-medium
+            tracking-wide
             cursor-pointer
-            text-[16px]
+            text-[18px]
+            transition-colors duration-200
             ${index === navLinks.length - 1 ? "mr-0" : "mr-10"}
-            text-white hover:text-teal-200`}
+            text-slate-200 hover:text-teal-200`}
             onClick={() => scrollToSection(nav.id)}
           >
             {nav.title}
@@ -78,12 +80,12 @@ const Navbar = () => {
             {navLinks.map((nav, index) => (
               <li
                 key={nav.id}
-                className={`font-poppins
-                font-normal
+                className={`font-ubuntu
+                font-medium
                 cursor-pointer
-                text-[16px]
+                text-[18px]
                 ${index === navLinks.length - 1 ? "mb-0" : "mb-4"}
-                text-white`}
+                text-white hover:text-teal-200`}
               >
                 <a href={`#${nav.id}`}>{nav.title}</a>
               </li>

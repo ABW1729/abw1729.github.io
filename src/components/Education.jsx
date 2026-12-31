@@ -24,30 +24,32 @@ const FeatureCard = ({
   index,
 }) => (
   <div
-    className={`flex flex-row p-6 rounded-[20px]
-	${index === educationList.length - 1 ? "mb-0" : "mb-6"} feature-card`}
+    className={`flex flex-row rounded-2xl border border-white/10 bg-white/[0.02] p-6 transition-colors duration-300 hover:border-teal-200/30 hover:bg-white/[0.04]
+	${index === educationList.length - 1 ? "mb-0" : "mb-6"}`}
   >
     <div
-      className={`w-[64px] h-[64px] rounded-full ${styles.flexCenter} bg-dimBlue`}
+      className={`h-[64px] w-[64px] flex-shrink-0 rounded-full ${styles.flexCenter} bg-white/95 p-1.5 ring-2 ring-white/20`}
     >
-      <img src={icon} alt="icon" className="w-[80%] h-[80%] object-contain" />
+      <img src={icon} alt={title} className="h-full w-full object-contain" />
     </div>
-    <div className="flex-1 flex flex-col ml-4">
-      <h4 className="font-poppins font-semibold text-white text-[20px] leading-[30px] mb-1 text-gradient">
+    <div className="ml-5 flex flex-1 flex-col">
+      <h4 className="mb-1 font-ubuntu text-[21px] font-bold tracking-tight leading-[28px] text-gradient">
         {title}
       </h4>
-      <p className="font-poppins font-normal text-white text-[16px] leading-[30px] mb-1 ">
+      <p className="mb-1.5 font-inter text-[15.5px] font-medium text-white">
         {degree}
       </p>
-      <p className="font-poppins font-normal text-dimWhite text-[14px] leading-[30px] mb-1">
+      <time className="mb-3 inline-block w-fit rounded-md bg-teal-200/10 px-2.5 py-0.5 font-mono text-[12px] font-medium text-teal-200/90">
         {duration}
-      </p>
-      <p className="font-poppins font-normal text-dimWhite text-[16px] leading-[30px] mb-1">   
-      ● {content1}
+      </time>
+      <p className="mb-1.5 font-inter text-[14.5px] leading-[1.65] text-slate-300">
+        <span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-teal-300/70 align-middle"></span>
+        {content1}
       </p>
       {content2 && (
-        <p className="font-poppins font-normal text-dimWhite text-[16px] leading-[30px] mb-1">     
-      ● {content2}
+        <p className="mb-1 font-inter text-[14.5px] leading-[1.65] text-slate-300">
+          <span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-teal-300/70 align-middle"></span>
+          {content2}
         </p>
       )}
     </div>
@@ -57,7 +59,7 @@ const FeatureCard = ({
 const Education = () => {
   return (
     <section id="education">
-      <h1 className="flex-1 font-poppins font-semibold ss:text-[55px] text-[45px] text-white ss:leading-[80px] leading-[80px]">
+      <h1 className="flex-1 font-ubuntu text-[42px] font-bold tracking-tight text-white ss:text-[54px] ss:leading-[72px] leading-[56px]">
         Education
       </h1>
       <motion.div
